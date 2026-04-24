@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FirstProject/FirstProject.csproj" />
+  <Project Path="SolveChallenge1/SolveChallenge1.csproj" />
+</Solution>
